@@ -1,0 +1,1786 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Journée scientifique sur l’intelligence artificielle &amp; santé, deuxième édition. Intelligence artificielle et oncologie : recherche et innovations pour un impact en santé publique. 18 janvier 2027, Académie Hassan II des sciences et techniques, Rabat."
+    />
+    <title>IA &amp; Santé</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- NAV -->
+    <header id="navbar" role="banner">
+      <div class="nav-inner">
+        <a
+          href="#home"
+          class="nav-logo"
+          aria-label="Journée scientifique IA et Santé – accueil"
+        >
+          <div class="nav-logo-text">
+            IA <span>&amp;</span> Santé<small
+              >2<sup>e</sup> édition · 18 janvier 2027</small
+            >
+          </div>
+        </a>
+        <button
+          class="hamburger"
+          id="hamburger"
+          aria-label="Ouvrir ou fermer la navigation"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="main-nav" aria-label="Navigation principale">
+          <ul>
+            <li><a href="#home">Accueil</a></li>
+            <li><a href="#about">Contexte</a></li>
+            <li><a href="#objectives">Objectifs</a></li>
+            <li><a href="#pillars">Axes</a></li>
+            <li><a href="#committee">Comités</a></li>
+            <li><a href="#speakers">Intervenants</a></li>
+            <li><a href="#program">Programme</a></li>
+            <li><a href="#partners">Partenaires</a></li>
+            <li><a href="#venue">Lieu</a></li>
+            <li><a href="#contact" class="nav-cta">Participer</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" aria-labelledby="hero-title">
+      <div class="hero-pattern"></div>
+      <div class="hero-geo"></div>
+      <div class="hero-inner">
+        <div class="hero-logos">
+          <img
+            src="imgs/MoroccoAI.png"
+            alt="MoroccoAI"
+            onerror="this.style.display = 'none'"
+          />
+          <span class="logo-sep" aria-hidden="true"></span>
+          <img
+            class="logo-tall"
+            src="imgs/AcademieHassanII.png"
+            alt="Royaume du Maroc – Académie Hassan II des Sciences et Techniques"
+            onerror="this.style.display = 'none'"
+          />
+        </div>
+        <div class="hero-edition">DEUXIÈME ÉDITION</div>
+        <h1 class="hero-title" id="hero-title">
+          <span class="lead-in">Journée scientifique sur</span>
+          <span class="highlight">L'intelligence artificielle &amp; santé</span>
+        </h1>
+        <p class="hero-theme">
+          <strong
+            >Intelligence artificielle
+            <span class="hl">et oncologie&nbsp;:</span></strong
+          >
+          recherche et innovations pour un impact en santé publique
+        </p>
+        <div class="hero-chips">
+          <div class="chip">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <rect x="3" y="4" width="18" height="18" rx="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+            18 janvier 2027
+          </div>
+          <div class="chip">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            Académie Hassan II des sciences et techniques, Rabat
+          </div>
+        </div>
+        <div class="hero-btns">
+          <button
+            class="btn btn-primary"
+            id="hero-register-btn"
+            aria-haspopup="dialog"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12 12c2.7 0 5-2.3 5-5s-2.3-5-5-5-5 2.3-5 5 2.3 5 5 5zm0 2c-3.3 0-10 1.7-10 5v2h20v-2c0-3.3-6.7-5-10-5z"
+              />
+            </svg>
+            Manifester mon intérêt
+          </button>
+          <a
+            href="Brochure_scientifique_IA_et_oncologie.pdf"
+            class="btn btn-outline"
+            target="_blank"
+            rel="noopener"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" />
+            </svg>
+            Télécharger la brochure
+          </a>
+          <a href="#program" class="btn btn-outline">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="9" />
+              <polyline points="12 7 12 12 15.5 14" />
+            </svg>
+            Voir le programme
+          </a>
+        </div>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <polyline points="6 9 12 15 18 9" />
+        </svg>
+        Défiler
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" aria-labelledby="about-title">
+      <div class="container">
+        <h2 class="section-title" id="about-title">Contexte et enjeux</h2>
+        <p class="section-sub">
+          Intelligence artificielle et oncologie&nbsp;: de la donnée multimodale
+          à la médecine de précision.
+        </p>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              L’<strong>intelligence artificielle (IA)</strong> ouvre de
+              nouvelles perspectives dans la lutte contre le cancer. Grâce à
+              l’analyse de données de santé variées (imagerie, données
+              biologiques, génomiques et cliniques), elle contribue à améliorer
+              le <strong>diagnostic</strong>, le
+              <strong>suivi des patients</strong> et la
+              <strong>personnalisation des traitements</strong>.
+            </p>
+
+            <p>
+              À l’interface entre <strong>Immunologie</strong> et
+              <strong>Oncologie</strong>, l’IA permet de mieux comprendre les
+              interactions entre le système immunitaire et les cellules
+              tumorales. Elle facilite notamment l’identification de nouveaux
+              <strong>biomarqueurs</strong>, la prédiction de la réponse aux
+              <strong>immunothérapies</strong> et le développement de stratégies
+              thérapeutiques personnalisées.
+            </p>
+
+            <p>
+              Ces avancées favorisent l’émergence d’une
+              <strong>médecine de précision</strong>, capable de mieux anticiper
+              l’évolution de la maladie, l’efficacité des traitements et leurs
+              éventuels effets indésirables.
+            </p>
+
+            <p>
+              Cependant, exploiter pleinement ce potentiel nécessite de
+              développer des solutions adaptées aux réalités locales. Les
+              modèles d’IA développés à partir de données provenant
+              principalement des pays du Nord ne sont pas toujours adaptés aux
+              spécificités des populations africaines. Il est donc essentiel de
+              renforcer les capacités locales en matière de
+              <strong>données, de recherche, d’innovation et d’expertise</strong
+              >, afin de développer une IA en santé pertinente et adaptée aux
+              besoins du continent africain.
+            </p>
+          </div>
+
+          <div class="about-stat-box">
+            <div class="stat-item">
+              <div class="num">2<sup>e</sup></div>
+              <div class="label">Édition de la journée</div>
+            </div>
+            <div class="stat-item">
+              <div class="num">4</div>
+              <div class="label">Conférences d’experts</div>
+            </div>
+            <div class="stat-item">
+              <div class="num">
+                18 janvier<br /><small style="font-size: 0.9rem">2027</small>
+              </div>
+              <div class="label">Date de l’événement</div>
+            </div>
+            <div class="stat-item">
+              <div class="num">2</div>
+              <div class="label">Ateliers thématiques parallèles</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OBJECTIVES -->
+    <section id="objectives" aria-labelledby="obj-title">
+      <div class="container">
+        <h2 class="section-title" id="obj-title">Objectifs</h2>
+        <p class="section-sub">
+          Cette édition a pour ambition de fédérer la communauté scientifique,
+          les professionnels de santé et les experts de l’IA autour d’une vision
+          commune et de projets stratégiques de R&amp;D, pour améliorer
+          durablement la prise en charge des patients atteints de cancer.
+        </p>
+
+        <div class="sub-label">
+          Contexte national&nbsp;: des défis à transformer en leviers
+        </div>
+        <div class="obj-grid">
+          <div class="obj-card">
+            <div class="obj-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <ellipse cx="12" cy="5" rx="8" ry="3" />
+                <path
+                  d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"
+                />
+              </svg>
+            </div>
+            <div class="obj-body">
+              <h4>Données</h4>
+              <p>
+                Données cliniques et biologiques fragmentées, hétérogènes et peu
+                structurées.
+              </p>
+            </div>
+          </div>
+
+          <div class="obj-card">
+            <div class="obj-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3" />
+                <path d="M14 3l5 5M14 3v5h5M19 8v2" />
+                <path d="M17.5 21l-3-1.2v-3.6l3-1.1 3 1.1v3.6z" />
+              </svg>
+            </div>
+            <div class="obj-body">
+              <h4>Cadre et intégration</h4>
+              <p>
+                Enjeux réglementaires, éthiques et organisationnels, avec une
+                intégration clinique encore difficile.
+              </p>
+            </div>
+          </div>
+
+          <div class="obj-card">
+            <div class="obj-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="8" r="3" />
+                <path d="M6 20v-1a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v1" />
+                <circle cx="4.8" cy="10.5" r="2" />
+                <circle cx="19.2" cy="10.5" r="2" />
+              </svg>
+            </div>
+            <div class="obj-body">
+              <h4>Équité et capacités</h4>
+              <p>
+                Disparités régionales, infrastructures numériques limitées et
+                besoin de formation en oncologie, de data scientists et de
+                spécialistes en IA.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="sub-label">Des priorités communes pour agir</div>
+        <div class="obj-grid">
+          <div class="obj-card">
+            <div class="obj-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="10.5" cy="10.5" r="6.5" />
+                <path d="M21 21l-5.2-5.2M8 13v-2M10.5 13V8M13 13v-3" />
+              </svg>
+            </div>
+            <div class="obj-body">
+              <h4>Comprendre</h4>
+              <p>
+                Évaluer les données disponibles et définir des approches
+                adaptées aux contraintes locales.
+              </p>
+            </div>
+          </div>
+
+          <div class="obj-card">
+            <div class="obj-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="5" r="2.2" />
+                <circle cx="5" cy="9" r="2" />
+                <circle cx="19" cy="9" r="2" />
+                <path
+                  d="M8 20v-2.5a2.5 2.5 0 0 1 2.5-2.5h3a2.5 2.5 0 0 1 2.5 2.5V20M2 17v-1.5A2.5 2.5 0 0 1 4.5 13M22 17v-1.5a2.5 2.5 0 0 0-2.5-2.5"
+                />
+              </svg>
+            </div>
+            <div class="obj-body">
+              <h4>Fédérer</h4>
+              <p>
+                Identifier des niches de recherche, mobiliser les acteurs et
+                favoriser les collaborations interinstitutionnelles.
+              </p>
+            </div>
+          </div>
+
+          <div class="obj-card">
+            <div class="obj-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="3" />
+                <path
+                  d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"
+                />
+              </svg>
+            </div>
+            <div class="obj-body">
+              <h4>Construire</h4>
+              <p>
+                Prioriser des solutions, traiter les enjeux éthiques et
+                juridiques, mettre en lumière des cas d’usage et établir des
+                feuilles de route pour des projets collaboratifs.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <p class="obj-closing">
+          <span
+            >Faire émerger une recherche en oncologie adaptée aux besoins du
+            Maroc.</span
+          >
+        </p>
+      </div>
+    </section>
+
+    <!-- OUTCOMES -->
+    <section id="outcomes" aria-labelledby="out-title">
+      <div class="container">
+        <h2 class="section-title" id="out-title">
+          Des résultats concrets pour la recherche et les soins
+        </h2>
+        <p class="section-sub">
+          Cinq résultats attendus de cette journée de rencontres entre
+          cliniciens, chercheurs et ingénieurs.
+        </p>
+        <div class="outcomes-grid">
+          <div class="outcome-card">
+            <div class="outcome-num">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"
+                />
+                <path d="M7.5 15h9" />
+              </svg>
+            </div>
+            <h3>Identifier des projets pilotes à fort impact en oncologie</h3>
+          </div>
+
+          <div class="outcome-card">
+            <div class="outcome-num">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="5" r="2.2" />
+                <circle cx="5" cy="9" r="2" />
+                <circle cx="19" cy="9" r="2" />
+                <path
+                  d="M8 20v-2.5a2.5 2.5 0 0 1 2.5-2.5h3a2.5 2.5 0 0 1 2.5 2.5V20M2 17v-1.5A2.5 2.5 0 0 1 4.5 13M22 17v-1.5a2.5 2.5 0 0 0-2.5-2.5"
+                />
+              </svg>
+            </div>
+            <h3>
+              Renforcer les synergies entre cliniciens, chercheurs et ingénieurs
+            </h3>
+          </div>
+
+          <div class="outcome-card">
+            <div class="outcome-num">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="5" y="3" width="14" height="18" rx="2" />
+                <path d="M9 8h6M9 12h3" />
+                <circle cx="15.5" cy="16.5" r="2" />
+              </svg>
+            </div>
+            <h3>
+              Créer un groupe de coordination permanent pour suivre les
+              recommandations
+            </h3>
+          </div>
+
+          <div class="outcome-card">
+            <div class="outcome-num">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3v18M6 21h12M5 7h14" />
+                <path
+                  d="M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"
+                />
+              </svg>
+            </div>
+            <h3>Proposer des adaptations éthiques et réglementaires</h3>
+          </div>
+
+          <div class="outcome-card">
+            <div class="outcome-num">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path
+                  d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"
+                />
+              </svg>
+            </div>
+            <h3>Mettre en réseau les acteurs marocains et internationaux</h3>
+          </div>
+        </div>
+        <p class="outcomes-closing">
+          Transformer les échanges en
+          <span>partenariats, recommandations et innovation.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- PILLARS -->
+    <section id="pillars" aria-labelledby="pil-title">
+      <div class="container">
+        <h2 class="section-title" id="pil-title">Deux axes thématiques</h2>
+        <p class="section-sub">
+          Les deux ateliers rapprochent les principales familles de données en
+          oncologie et les leviers d’innovation thérapeutique, afin de faire
+          émerger des pistes d’expertise marocaine durables.
+        </p>
+        <div class="pillars-stack">
+          <div
+            class="pillar-card"
+            style="--pillar-img: url(&quot;imgs/imaging.png&quot;)"
+          >
+            <div class="pillar-num-col">
+              <div class="p-num">1</div>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="13" rx="2" />
+                <path d="M8 21h8M12 17v4M7 12l3-3 3 3 4-5" />
+              </svg>
+            </div>
+            <div class="pillar-body">
+              <span class="pillar-focus">Axe 1</span>
+              <h3>
+                Imagerie médicale et anatomopathologie augmentées par l’IA
+              </h3>
+              <p class="purpose">
+                Des données multimodales au service d’un diagnostic plus précis
+                et d’une meilleure prise en charge des patients.
+              </p>
+              <div class="pillar-groups">
+                <div class="pillar-group">
+                  <div class="pillar-group-label">Données concernées</div>
+                  <ul class="pillar-chips">
+                    <li>IRM</li>
+                    <li>Scanner</li>
+                    <li>PET-scan</li>
+                    <li>Radiographie</li>
+                    <li>Échographie tumorale</li>
+                    <li>Lames numériques</li>
+                    <li>Comptes rendus associés</li>
+                  </ul>
+                </div>
+
+                <div class="pillar-group">
+                  <div class="pillar-group-label">Pistes de travail</div>
+                  <ul class="pillar-questions">
+                    <li>Détection et segmentation des tumeurs</li>
+                    <li>
+                      Suivi de leur évolution et de la réponse aux traitements
+                    </li>
+                    <li>Explicabilité pour la décision clinique</li>
+                    <li>Fusion imagerie-pathologie-texte</li>
+                    <li>Intégration aux workflows hospitaliers</li>
+                  </ul>
+                </div>
+
+                <div class="pillar-group">
+                  <div class="pillar-group-label">Pathologies cibles</div>
+                  <ul class="pillar-chips">
+                    <li>Cancers du sein</li>
+                    <li>Cancers pulmonaires</li>
+                    <li>Cancers colorectaux</li>
+                    <li>Autres tumeurs solides</li>
+                  </ul>
+                </div>
+
+                <div class="pillar-group">
+                  <div class="pillar-group-label">Axes prioritaires</div>
+                  <ul class="pillar-questions">
+                    <li>Algorithmes robustes et validés cliniquement</li>
+                    <li>Biomarqueurs d’imagerie</li>
+                    <li>Outils d’aide à la décision</li>
+                    <li>Interopérabilité et standards</li>
+                    <li>Évaluation d’impact en conditions réelles</li>
+                  </ul>
+                </div>
+
+                <div class="pillar-group">
+                  <div class="pillar-group-label">
+                    Projets pilotes cliniques
+                  </div>
+                  <ul class="pillar-questions">
+                    <li>Déploiement sur des cohortes hospitalières</li>
+                    <li>Validation prospective</li>
+                    <li>Intégration dans les parcours de soins</li>
+                    <li>Mesure des bénéfices pour les patients</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="pillar-card"
+            style="--pillar-img: url(&quot;imgs/genomics.png&quot;)"
+          >
+            <div class="pillar-num-col">
+              <div class="p-num">2</div>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 3c0 5 10 5 10 9s-10 4-10 9" />
+                <path d="M17 3c0 5-10 5-10 9s10 4 10 9" />
+                <path d="M8.5 6.5h7M8.5 17.5h7" />
+              </svg>
+            </div>
+            <div class="pillar-body">
+              <span class="pillar-focus">Axe 2</span>
+              <h3>Génomique, bio-informatique et médecine de précision</h3>
+              <p class="purpose">
+                Des données pour des traitements plus efficaces et plus
+                personnalisés.
+              </p>
+              <div class="pillar-groups">
+                <div class="pillar-group">
+                  <div class="pillar-group-label">Données mobilisées</div>
+                  <ul class="pillar-chips">
+                    <li>Profils génomiques et transcriptomiques</li>
+                    <li>Données multi-omiques</li>
+                    <li>Biomarqueurs</li>
+                    <li>Données cliniques</li>
+                    <li>Rapports génétiques</li>
+                  </ul>
+                </div>
+
+                <div class="pillar-group">
+                  <div class="pillar-group-label">
+                    Pistes de recherche et d’innovation
+                  </div>
+                  <ul class="pillar-questions">
+                    <li>
+                      <strong>Stratification moléculaire</strong>&nbsp;:
+                      identifier des sous-groupes de patients pour des
+                      traitements plus ciblés
+                    </li>
+                    <li>
+                      <strong
+                        >Prédiction de la réponse aux traitements ciblés et à
+                        l’immunothérapie</strong
+                      >&nbsp;: anticiper l’efficacité des traitements pour une
+                      meilleure prise en charge
+                    </li>
+                    <li>
+                      <strong
+                        >Intégration multi-omique et découverte de
+                        biomarqueurs</strong
+                      >&nbsp;: des approches adaptées aux cohortes de taille
+                      limitée
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="pillar-group">
+                  <div class="pillar-group-label">Livrables attendus</div>
+                  <ul class="pillar-chips">
+                    <li>Feuille de route bio-IA en oncologie</li>
+                    <li>Projets structurants</li>
+                    <li>Recommandations éthiques</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="niche">
+          <h3>
+            Quelle niche pour une
+            <span>expertise marocaine durable&nbsp;?</span>
+          </h3>
+          <blockquote>
+            « La donnée détermine la méthode, la valeur scientifique et la niche
+            d’excellence. »
+          </blockquote>
+          <p>
+            Les données textuelles et certaines données physiologiques sont
+            transversales à l’ensemble des ateliers.
+          </p>
+          <ul class="pillar-chips">
+            <li>Identifier des niches scientifiques crédibles</li>
+            <li>Structurer des données oncologiques multimodales</li>
+            <li>Adapter les méthodes d’IA aux contraintes locales</li>
+            <li>
+              Renforcer les synergies entre recherche fondamentale, clinique et
+              translationnelle
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMMITTEES -->
+    <section id="committee" aria-labelledby="com-title">
+      <div class="container">
+        <h2 class="section-title" id="com-title">Comités</h2>
+        <p class="section-sub">
+          Les équipes derrière la deuxième édition de la Journée scientifique
+          sur l’intelligence artificielle &amp; santé.
+        </p>
+
+        <div class="sub-label">Comité de pilotage</div>
+        <div class="committee-grid">
+          <div class="committee-card">
+            <div class="committee-photo">
+              <img src="imgs/RE.jpg" alt="Rajae El Aouad" />
+            </div>
+            <div class="committee-name">Rajae El Aouad</div>
+            <div class="committee-affil">
+              Académie Hassan II des Sciences et Techniques
+            </div>
+          </div>
+          <div class="committee-card">
+            <div class="committee-photo">
+              <img src="imgs/HE.jpg" alt="Hassan Errihani" />
+            </div>
+            <div class="committee-name">Hassan Errihani</div>
+            <div class="committee-affil">
+              Association Marocaine de formation et de Recherche en Oncologie
+              Médicale
+            </div>
+          </div>
+          <div class="committee-card">
+            <div class="committee-photo">
+              <img src="imgs/MG.jpg" alt="Malik Ghalab" />
+            </div>
+            <div class="committee-name">Malik Ghalab</div>
+            <div class="committee-affil">
+              Académie Hassan II des Sciences et Techniques
+            </div>
+          </div>
+          <div class="committee-card">
+            <div class="committee-photo">
+              <img src="imgs/MK.jpg" alt="Mohammed Khalil" />
+            </div>
+            <div class="committee-name">Mohammed Khalil</div>
+            <div class="committee-affil">MoroccoAI</div>
+          </div>
+          <div class="committee-card">
+            <div class="committee-photo" role="img" aria-label="Meryem Khyati">
+              MK
+            </div>
+            <div class="committee-name">Meryem Khyati</div>
+            <div class="committee-affil">Institut Pasteur du Maroc</div>
+          </div>
+        </div>
+
+        <div class="sub-label">Comité scientifique</div>
+        <div class="committee-grid">
+          <div class="committee-card">
+            <div class="committee-photo">
+              <img src="imgs/TC.jpg" alt="Taeb Chkili" />
+            </div>
+            <div class="committee-name">Taeb Chkili</div>
+            <div class="committee-affil">
+              Académie Hassan II des Sciences et Techniques
+            </div>
+          </div>
+          <div class="committee-card">
+            <div class="committee-photo">
+              <img src="imgs/RE.jpg" alt="Rajae El Aouad" />
+            </div>
+            <div class="committee-name">Rajae El Aouad</div>
+            <div class="committee-affil">
+              Académie Hassan II des Sciences et Techniques
+            </div>
+          </div>
+          <div class="committee-card">
+            <div class="committee-photo">
+              <img src="imgs/HE.jpg" alt="Hassan Errihani" />
+            </div>
+            <div class="committee-name">Hassan Errihani</div>
+            <div class="committee-affil">
+              Association Marocaine de formation et de Recherche en Oncologie
+              Médicale
+            </div>
+          </div>
+          <div class="committee-card">
+            <div class="committee-photo">
+              <img src="imgs/KFM.jpg" alt="Karim Filali Maltouf" />
+            </div>
+            <div class="committee-name">Karim Filali Maltouf</div>
+            <div class="committee-affil">
+              Académie Hassan II des Sciences et Techniques
+            </div>
+          </div>
+          <div class="committee-card">
+            <div class="committee-photo">
+              <img src="imgs/MK.jpg" alt="Mohammed Khalil" />
+            </div>
+            <div class="committee-name">Mohammed Khalil</div>
+            <div class="committee-affil">MoroccoAI</div>
+          </div>
+          <div class="committee-card">
+            <div class="committee-photo">
+              <img src="imgs/AK.jpg" alt="Abdeslam Khamlichi" />
+            </div>
+            <div class="committee-name">Abdeslam Khamlichi</div>
+            <div class="committee-affil">
+              Académie Hassan II des Sciences et Techniques
+            </div>
+          </div>
+          <div class="committee-card">
+            <div class="committee-photo" role="img" aria-label="Meryem Khyati">
+              MK
+            </div>
+            <div class="committee-name">Meryem Khyati</div>
+            <div class="committee-affil">Institut Pasteur du Maroc</div>
+          </div>
+          <div class="committee-card">
+            <div class="committee-photo">
+              <img src="imgs/IL.jpg" alt="Issam Lalya" />
+            </div>
+            <div class="committee-name">Issam Lalya</div>
+            <div class="committee-affil">Société Marocaine de Cancérologie</div>
+          </div>
+          <div class="committee-card">
+            <div class="committee-photo">
+              <img src="imgs/AM.jpg" alt="Abdelhak Mahmoudi" />
+            </div>
+            <div class="committee-name">Abdelhak Mahmoudi</div>
+            <div class="committee-affil">MoroccoAI</div>
+          </div>
+          <div class="committee-card">
+            <div class="committee-photo">
+              <img src="imgs/SN.jpg" alt="Sellama Nadifi" />
+            </div>
+            <div class="committee-name">Sellama Nadifi</div>
+            <div class="committee-affil">
+              Académie Hassan II des Sciences et Techniques
+            </div>
+          </div>
+          <div class="committee-card">
+            <div class="committee-photo">
+              <img src="imgs/AS.jpg" alt="Albert Sasson" />
+            </div>
+            <div class="committee-name">Albert Sasson</div>
+            <div class="committee-affil">
+              Académie Hassan II des Sciences et Techniques
+            </div>
+          </div>
+          <div class="committee-card">
+            <div class="committee-photo">
+              <img src="imgs/AZS.jpg" alt="Aziz Sefiani" />
+            </div>
+            <div class="committee-name">Aziz Sefiani</div>
+            <div class="committee-affil">
+              Académie Hassan II des Sciences et Techniques
+            </div>
+          </div>
+        </div>
+
+        <div class="sub-label">Comité d'organisation</div>
+        <div class="committee-grid">
+          <div class="committee-card">
+            <div class="committee-photo">
+              <img src="imgs/RE.jpg" alt="Rajae El Aouad" />
+            </div>
+            <div class="committee-name">Rajae El Aouad</div>
+            <div class="committee-affil">
+              Académie Hassan II des Sciences et Techniques
+            </div>
+          </div>
+          <div class="committee-card">
+            <div class="committee-photo">
+              <img src="imgs/DEM.jpg" alt="Driss El Malzoumi" />
+            </div>
+            <div class="committee-name">Driss El Malzoumi</div>
+            <div class="committee-affil">
+              Académie Hassan II des Sciences et Techniques
+            </div>
+          </div>
+          <div class="committee-card">
+            <div class="committee-photo">
+              <img src="imgs/KFM.jpg" alt="Karim Filali Maltouf" />
+            </div>
+            <div class="committee-name">Karim Filali Maltouf</div>
+            <div class="committee-affil">
+              Académie Hassan II des Sciences et Techniques
+            </div>
+          </div>
+          <div class="committee-card">
+            <div class="committee-photo">
+              <img src="imgs/HH.jpg" alt="Hicham Hammouchi" />
+            </div>
+            <div class="committee-name">Hicham Hammouchi</div>
+            <div class="committee-affil">MoroccoAI</div>
+          </div>
+          <div class="committee-card">
+            <div class="committee-photo">
+              <img src="imgs/MK.jpg" alt="Mohammed Khalil" />
+            </div>
+            <div class="committee-name">Mohammed Khalil</div>
+            <div class="committee-affil">MoroccoAI</div>
+          </div>
+          <div class="committee-card">
+            <div class="committee-photo">
+              <img src="imgs/RL.jpg" alt="Redouane Lguensat" />
+            </div>
+            <div class="committee-name">Redouane Lguensat</div>
+            <div class="committee-affil">MoroccoAI</div>
+          </div>
+          <div class="committee-card">
+            <div class="committee-photo">
+              <img src="imgs/AM.jpg" alt="Abdelhak Mahmoudi" />
+            </div>
+            <div class="committee-name">Abdelhak Mahmoudi</div>
+            <div class="committee-affil">MoroccoAI</div>
+          </div>
+          <div class="committee-card">
+            <div class="committee-photo">
+              <img src="imgs/AS.jpeg" alt="Ahmed Slaoui" />
+            </div>
+            <div class="committee-name">Ahmed Slaoui</div>
+            <div class="committee-affil">
+              Académie Hassan II des Sciences et Techniques
+            </div>
+          </div>
+          <div class="committee-card">
+            <div class="committee-photo">
+              <img src="imgs/MZ.jpg" alt="Mohamed Zouidine" />
+            </div>
+            <div class="committee-name">Mohamed Zouidine</div>
+            <div class="committee-affil">MoroccoAI</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPEAKERS -->
+    <section id="speakers" aria-labelledby="spk-title">
+      <div class="container">
+        <h2 class="section-title" id="spk-title">Intervenants</h2>
+        <p class="section-sub">
+          Quatre conférences portées par des experts de l’oncologie et de
+          l’intelligence artificielle, au Maroc et à l’international.
+        </p>
+
+        <div class="speakers-panels">
+          <div>
+            <div class="spk-panel-label">Conférence introductive</div>
+            <div class="spk-grid">
+              <div class="spk-card">
+                <div class="spk-card-top">
+                  <div class="spk-avatar">SW</div>
+                  <div class="spk-name">Dr Sara Watson</div>
+                  <div class="spk-role">Institut Marie Curie, France</div>
+                </div>
+                <button
+                  class="spk-bio-btn"
+                  data-spk="SW"
+                  aria-label="Voir le titre de la session de Dr Sara Watson"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                    <line x1="3" y1="9" x2="21" y2="9" />
+                    <line x1="9" y1="21" x2="9" y2="9" />
+                  </svg>
+                  Titre de la session
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="spk-panel-label">Conférences plénières</div>
+            <div class="spk-grid">
+              <div class="spk-card">
+                <div class="spk-card-top">
+                  <div class="spk-avatar">NS</div>
+                  <div class="spk-name">Dr Nicolas Servant</div>
+                  <div class="spk-role">Institut Marie Curie, France</div>
+                </div>
+                <button
+                  class="spk-bio-btn"
+                  data-spk="NS"
+                  aria-label="Voir le titre de la session de Dr Nicolas Servant"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                    <line x1="3" y1="9" x2="21" y2="9" />
+                    <line x1="9" y1="21" x2="9" y2="9" />
+                  </svg>
+                  Titre de la session
+                </button>
+              </div>
+
+              <div class="spk-card">
+                <div class="spk-card-top">
+                  <div class="spk-avatar">
+                    <img
+                      src="imgs/HE.jpg"
+                      alt=""
+                      onerror="this.style.display = 'none'"
+                    />
+                  </div>
+                  <div class="spk-name">Pr Hassan Errihani</div>
+                  <div class="spk-role">
+                    Institut National d’Oncologie, Maroc
+                  </div>
+                </div>
+                <button
+                  class="spk-bio-btn"
+                  data-spk="HE"
+                  aria-label="Voir le titre de la session de Pr Hassan Errihani"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                    <line x1="3" y1="9" x2="21" y2="9" />
+                    <line x1="9" y1="21" x2="9" y2="9" />
+                  </svg>
+                  Titre de la session
+                </button>
+              </div>
+
+              <div class="spk-card">
+                <div class="spk-card-top">
+                  <div class="spk-avatar">AG</div>
+                  <div class="spk-name">Agathe Guilloux</div>
+                  <div class="spk-role">Université Paris Cité, France</div>
+                </div>
+                <button
+                  class="spk-bio-btn"
+                  data-spk="AG"
+                  aria-label="Voir le titre de la session de Agathe Guilloux"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                    <line x1="3" y1="9" x2="21" y2="9" />
+                    <line x1="9" y1="21" x2="9" y2="9" />
+                  </svg>
+                  Titre de la session
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAM -->
+    <section id="program" aria-labelledby="prog-title">
+      <div class="container">
+        <h2 class="section-title" id="prog-title">Programme</h2>
+        <p class="section-sub">
+          Une journée de conférences, d’ateliers parallèles et de présentations
+          de projets – lundi 18 janvier 2027, de 08h30 à 18h15.
+        </p>
+        <div class="timeline" role="list">
+          <div class="tl-item" role="listitem">
+            <div class="tl-time">08h30<br />09h00</div>
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-card break">
+              <h4>Accueil des participants</h4>
+            </div>
+          </div>
+
+          <div class="tl-item" role="listitem">
+            <div class="tl-time">09h00<br />09h30</div>
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-card panel">
+              <h4>Séance d’ouverture</h4>
+            </div>
+          </div>
+
+          <div class="tl-item" role="listitem">
+            <div class="tl-time">09h30<br />10h00</div>
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-card panel">
+              <span class="tl-tag">Conférence introductive</span>
+              <h4>Dr Sara Watson</h4>
+              <p class="tl-aff">Institut Marie Curie, France</p>
+              <p>
+                Intelligence artificielle et oncologie&nbsp;: de la révolution
+                des données à la médecine de précision
+              </p>
+            </div>
+          </div>
+
+          <div class="tl-item" role="listitem">
+            <div class="tl-time">10h00<br />10h30</div>
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-card panel">
+              <span class="tl-tag">Conférence plénière</span>
+              <h4>Dr Nicolas Servant</h4>
+              <p class="tl-aff">Institut Marie Curie, France</p>
+              <p>
+                Développer une intelligence artificielle clinique robuste en
+                oncologie&nbsp;: défis méthodologiques, données et explicabilité
+              </p>
+            </div>
+          </div>
+
+          <div class="tl-item" role="listitem">
+            <div class="tl-time">10h30<br />10h45</div>
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-card break">
+              <h4>Discussion</h4>
+            </div>
+          </div>
+
+          <div class="tl-item" role="listitem">
+            <div class="tl-time">10h45<br />11h00</div>
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-card break">
+              <h4>Pause-café</h4>
+            </div>
+          </div>
+
+          <div class="tl-item" role="listitem">
+            <div class="tl-time">11h00<br />11h30</div>
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-card panel">
+              <span class="tl-tag">Conférence plénière</span>
+              <h4>Pr Hassan Errihani</h4>
+              <p class="tl-aff">Institut National d’Oncologie, Maroc</p>
+              <p>État des lieux de la recherche en oncologie au Maroc</p>
+            </div>
+          </div>
+
+          <div class="tl-item" role="listitem">
+            <div class="tl-time">11h30<br />12h00</div>
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-card panel">
+              <span class="tl-tag">Conférence plénière</span>
+              <h4>Agathe Guilloux</h4>
+              <p class="tl-aff">Université Paris Cité, France</p>
+              <p>
+                Intelligence artificielle et recherche clinique en oncologie
+              </p>
+            </div>
+          </div>
+
+          <div class="tl-item" role="listitem">
+            <div class="tl-time">12h00<br />12h15</div>
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-card break">
+              <h4>Discussion</h4>
+            </div>
+          </div>
+
+          <div class="tl-item" role="listitem">
+            <div class="tl-time">12h15<br />13h15</div>
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-card panel">
+              <span class="tl-tag">Ateliers thématiques parallèles</span>
+              <h4>
+                Atelier 1&nbsp;: Imagerie médicale et anatomopathologie
+                augmentées par l’IA
+              </h4>
+              <h4>
+                Atelier 2&nbsp;: Génomique, bio-informatique, immunothérapie et
+                médecine de précision en oncologie
+              </h4>
+            </div>
+          </div>
+
+          <div class="tl-item" role="listitem">
+            <div class="tl-time">13h15<br />14h15</div>
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-card break">
+              <h4>Pause déjeuner</h4>
+            </div>
+          </div>
+
+          <div class="tl-item" role="listitem">
+            <div class="tl-time">14h15<br />15h15</div>
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-card">
+              <h4>Restitution des ateliers et discussion</h4>
+            </div>
+          </div>
+
+          <div class="tl-item" role="listitem">
+            <div class="tl-time">15h15<br />16h15</div>
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-card panel">
+              <span class="tl-tag">Panel</span>
+              <h4>
+                Leviers d’accélération de la recherche à l’interface de l’IA et
+                de l’oncologie
+              </h4>
+            </div>
+          </div>
+
+          <div class="tl-item" role="listitem">
+            <div class="tl-time">16h15<br />16h30</div>
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-card break">
+              <h4>Pause-café</h4>
+            </div>
+          </div>
+
+          <div class="tl-item" role="listitem">
+            <div class="tl-time">16h30<br />18h00</div>
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-card panel">
+              <span class="tl-tag">Projets de recherche</span>
+              <h4>
+                Présentation de projets de recherche marocains en IA et
+                oncologie
+              </h4>
+            </div>
+          </div>
+
+          <div class="tl-item" role="listitem">
+            <div class="tl-time">18h00<br />18h15</div>
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="tl-card">
+              <h4>Conclusions et clôture</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BIO MODAL -->
+    <div
+      class="bio-modal-overlay"
+      id="bio-modal-overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="bio-modal-name"
+    >
+      <div class="bio-modal" id="bio-modal">
+        <div class="bio-modal-header">
+          <div class="bio-modal-avatar" id="bio-modal-initials"></div>
+          <div class="bio-modal-hinfo">
+            <div class="bio-panel-tag" id="bio-modal-panel">Conférence</div>
+            <h3 id="bio-modal-name">Nom de l’intervenant</h3>
+            <div class="bio-role-h" id="bio-modal-role">Institution</div>
+          </div>
+          <button
+            class="bio-modal-close"
+            id="bio-modal-close"
+            aria-label="Fermer la fenêtre"
+          >
+            <svg viewBox="0 0 24 24" stroke-width="2">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+        <div class="bio-modal-body" id="bio-modal-body"></div>
+      </div>
+    </div>
+
+    <!-- PARTNERS -->
+    <section id="partners" aria-labelledby="par-title">
+      <div class="container">
+        <h2 class="section-title" id="par-title">
+          Organisateurs &amp; partenaires
+        </h2>
+        <div class="partners-grid">
+          <div class="partner-card">
+            <div class="partner-logo-placeholder">
+              <img
+                src="imgs/AcademieHassanII.png"
+                alt="Royaume du Maroc – Académie Hassan II des Sciences et Techniques"
+                onerror="this.style.display = 'none'"
+              />
+            </div>
+            <div class="partner-role">Organisateur</div>
+            <div class="partner-name">
+              Académie Hassan II des sciences et techniques, Rabat
+            </div>
+          </div>
+          <div class="partner-card">
+            <div class="partner-logo-placeholder">
+              <img
+                src="imgs/MoroccoAI.png"
+                alt="MoroccoAI"
+                onerror="this.style.display = 'none'"
+              />
+            </div>
+            <div class="partner-role">Organisateur</div>
+            <div class="partner-name">MorccoAI</div>
+          </div>
+          <div class="partner-card">
+            <div class="partner-logo-placeholder">
+              <img
+                src="imgs/AMFROM.png"
+                alt="AMFROM"
+                onerror="this.style.display = 'none'"
+              />
+            </div>
+            <div class="partner-role">En collaboration avec</div>
+            <div class="partner-name">
+              Association Marocaine de Formation et de Recherche en Oncologie
+              Médicale
+            </div>
+          </div>
+          <div class="partner-card">
+            <div class="partner-logo-placeholder">
+              <img
+                src="imgs/SMC.png"
+                alt="Société Marocaine de Cancérologie"
+                onerror="this.style.display = 'none'"
+              />
+            </div>
+            <div class="partner-role">En collaboration avec</div>
+            <div class="partner-name">Société Marocaine de Cancérologie</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VENUE -->
+    <section id="venue" aria-labelledby="ven-title">
+      <div class="container">
+        <h2 class="section-title" id="ven-title">Lieu</h2>
+        <p class="section-sub">
+          Rendez-vous à Rabat pour une journée d’échanges entre la communauté
+          scientifique, les professionnels de santé et les experts de l’IA.
+        </p>
+        <div class="venue-grid">
+          <div class="venue-info">
+            <h3>Académie Hassan II des sciences et techniques</h3>
+            <div class="venue-sub">Rabat, Maroc</div>
+            <p>
+              La deuxième édition de la Journée scientifique sur l’intelligence
+              artificielle &amp; santé se tient à l’Académie Hassan II des
+              sciences et techniques, sur le thème «&nbsp;Intelligence
+              artificielle et oncologie&nbsp;: recherche et innovations pour un
+              impact en santé publique&nbsp;».
+            </p>
+            <div class="venue-detail">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span
+                >Académie Hassan II des sciences et techniques, Rabat –
+                Maroc</span
+              >
+            </div>
+            <div class="venue-detail">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+              <span>18 janvier 2027 | 08h30 – 18h15</span>
+            </div>
+          </div>
+          <div class="venue-map-placeholder" aria-label="Carte du lieu">
+            <iframe
+              src="https://www.google.com/maps?q=Acad%C3%A9mie+Hassan+II+des+sciences+et+techniques+Rabat&amp;output=embed"
+              width="100%"
+              height="450"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Carte – Académie Hassan II des sciences et techniques, Rabat"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" aria-labelledby="con-title">
+      <div class="container">
+        <div class="contact-inner">
+          <h2 class="section-title" id="con-title">
+            Rejoignez-nous le 18 janvier 2027
+          </h2>
+          <p>
+            Cette édition a pour ambition de fédérer la communauté scientifique,
+            les professionnels de santé et les experts de l’IA autour d’une
+            vision commune, afin de structurer les données, stimuler
+            l’innovation locale et améliorer durablement la prise en charge des
+            patients atteints de cancer.
+          </p>
+          <div class="contact-links">
+            <a
+              href="mailto:team@morocco.ai"
+              class="contact-link"
+              aria-label="Écrire à l’équipe MoroccoAI"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                />
+                <polyline
+                  points="22,6 12,13 2,6"
+                  stroke="#082B50"
+                  stroke-width="1.5"
+                  fill="none"
+                />
+              </svg>
+              team@morocco.ai
+            </a>
+            <a
+              href="https://morocco.ai"
+              class="contact-link"
+              target="_blank"
+              rel="noopener"
+              aria-label="Visiter le site de MoroccoAI"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <line
+                  x1="2"
+                  y1="12"
+                  x2="22"
+                  y2="12"
+                  stroke="#082B50"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+                  fill="none"
+                  stroke="#082B50"
+                  stroke-width="1.5"
+                />
+              </svg>
+              www.morocco.ai
+            </a>
+          </div>
+          <div class="contact-btn-row">
+            <button
+              class="btn btn-primary"
+              id="contact-register-btn"
+              aria-haspopup="dialog"
+            >
+              Manifester mon intérêt
+            </button>
+            <a
+              href="Brochure_scientifique_IA_et_oncologie.pdf"
+              class="btn btn-outline"
+              target="_blank"
+              rel="noopener"
+            >
+              Télécharger la brochure
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>
+        Journée scientifique sur l'intelligence artificielle &amp; santé - 2<sup
+          >e</sup
+        >
+        édition · Académie Hassan II des sciences et techniques ·
+        <a href="https://morocco.ai" target="_blank" rel="noopener"
+          >MoroccoAI</a
+        >
+      </p>
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <button id="back-top" aria-label="Retour en haut">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <polyline
+          points="18 15 12 9 6 15"
+          stroke="white"
+          stroke-width="2.5"
+          fill="none"
+        />
+      </svg>
+    </button>
+
+    <!-- REGISTER MODAL -->
+    <div
+      class="modal-overlay"
+      id="modal-overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+    >
+      <div class="modal" id="modal">
+        <button
+          class="modal-close"
+          id="modal-close"
+          aria-label="Fermer le formulaire"
+        >
+          <svg viewBox="0 0 24 24">
+            <line
+              x1="18"
+              y1="6"
+              x2="6"
+              y2="18"
+              stroke="currentColor"
+              stroke-width="2"
+            />
+            <line
+              x1="6"
+              y1="6"
+              x2="18"
+              y2="18"
+              stroke="currentColor"
+              stroke-width="2"
+            />
+          </svg>
+        </button>
+        <!-- À METTRE À JOUR : ce formulaire est celui de l'édition précédente. Remplacez l'URL par celui de la journée du 18 janvier 2027. -->
+        <iframe
+          src="https://docs.google.com/forms/d/e/1FAIpQLSccy7JWZV2IuGkkQhCHzj1xuTacOJkXg2ZyhXCA3efz8aFmZQ/viewform?embedded=true"
+          width="100%"
+          height="100%"
+          frameborder="0"
+          marginheight="0"
+          marginwidth="0"
+          title="Formulaire"
+          >Chargement…</iframe
+        >
+      </div>
+    </div>
+
+    <script
+      data-cfasync="false"
+      src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+    ></script>
+    <script>
+      (function () {
+        "use strict";
+
+        /* ── NAV SCROLL EFFECT ── */
+        const navbar = document.getElementById("navbar");
+        const backTop = document.getElementById("back-top");
+        const sections = document.querySelectorAll("section[id]");
+        const navLinks = document.querySelectorAll("nav ul li a");
+
+        window.addEventListener(
+          "scroll",
+          () => {
+            const y = window.scrollY;
+            navbar.classList.toggle("scrolled", y > 40);
+            backTop.classList.toggle("visible", y > 400);
+
+            // Active nav link
+            let current = "";
+            sections.forEach((sec) => {
+              if (y >= sec.offsetTop - 100) current = sec.id;
+            });
+            navLinks.forEach((a) => {
+              a.classList.toggle(
+                "active",
+                a.getAttribute("href") === "#" + current,
+              );
+            });
+          },
+          { passive: true },
+        );
+
+        /* ── SMOOTH SCROLL ── */
+        document.querySelectorAll('a[href^="#"]').forEach((a) => {
+          a.addEventListener("click", (e) => {
+            const target = document.querySelector(a.getAttribute("href"));
+            if (target) {
+              e.preventDefault();
+              target.scrollIntoView({ behavior: "smooth", block: "start" });
+              // Close mobile nav
+              document.getElementById("main-nav").classList.remove("open");
+              document
+                .getElementById("hamburger")
+                .setAttribute("aria-expanded", "false");
+            }
+          });
+        });
+
+        /* ── HAMBURGER ── */
+        document
+          .getElementById("hamburger")
+          .addEventListener("click", function () {
+            const nav = document.getElementById("main-nav");
+            const open = nav.classList.toggle("open");
+            this.setAttribute("aria-expanded", open);
+          });
+
+        /* ── BACK TO TOP ── */
+        backTop.addEventListener("click", () =>
+          window.scrollTo({ top: 0, behavior: "smooth" }),
+        );
+
+        /* ── MODAL ── */
+        const overlay = document.getElementById("modal-overlay");
+        const modal = document.getElementById("modal");
+        const closeBtn = document.getElementById("modal-close");
+        const formWrap = document.getElementById("modal-form-wrap");
+        const successWrap = document.getElementById("modal-success");
+        let lastFocused;
+
+        const focusableSelector =
+          'button, input, select, textarea, a[href], [tabindex]:not([tabindex="-1"])';
+
+        function openModal() {
+          lastFocused = document.activeElement;
+          overlay.classList.add("open");
+          document.body.style.overflow = "hidden";
+          setTimeout(() => {
+            const firstEl = modal.querySelector(focusableSelector);
+            if (firstEl) firstEl.focus();
+          }, 50);
+        }
+
+        function closeModal() {
+          overlay.classList.remove("open");
+          document.body.style.overflow = "";
+          if (lastFocused) lastFocused.focus();
+        }
+
+        document
+          .getElementById("hero-register-btn")
+          .addEventListener("click", openModal);
+        document
+          .getElementById("contact-register-btn")
+          .addEventListener("click", openModal);
+        closeBtn.addEventListener("click", closeModal);
+        overlay.addEventListener("click", (e) => {
+          if (e.target === overlay) closeModal();
+        });
+
+        // Focus trap
+        modal.addEventListener("keydown", (e) => {
+          if (e.key !== "Tab") return;
+          const focusable = Array.from(
+            modal.querySelectorAll(focusableSelector),
+          ).filter((el) => !el.disabled);
+          const first = focusable[0],
+            last = focusable[focusable.length - 1];
+          if (e.shiftKey && document.activeElement === first) {
+            e.preventDefault();
+            last.focus();
+          } else if (!e.shiftKey && document.activeElement === last) {
+            e.preventDefault();
+            first.focus();
+          }
+        });
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && overlay.classList.contains("open"))
+            closeModal();
+        });
+
+        /* ── BIO MODAL ── */
+        const BIOS = {
+          SW: {
+            name: "Dr Sara Watson",
+            initials: "SW",
+            panel: "Conférence introductive",
+            role: "Institut Marie Curie, France",
+            bio: [
+              "« Intelligence artificielle et oncologie : de la révolution des données à la médecine de précision »",
+              "Horaire : 09h30 – 10h00",
+            ],
+          },
+          NS: {
+            name: "Dr Nicolas Servant",
+            initials: "NS",
+            panel: "Conférence plénière",
+            role: "Institut Marie Curie, France",
+            bio: [
+              "« Développer une intelligence artificielle clinique robuste en oncologie : défis méthodologiques, données et explicabilité »",
+              "Horaire : 10h00 – 10h30",
+            ],
+          },
+          HE: {
+            name: "Pr Hassan Errihani",
+            initials: "HE",
+            panel: "Conférence plénière",
+            role: "Institut National d’Oncologie, Maroc",
+            bio: [
+              "« État des lieux de la recherche en oncologie au Maroc »",
+              "Horaire : 11h00 – 11h30",
+            ],
+          },
+          AG: {
+            name: "Agathe Guilloux",
+            initials: "AG",
+            panel: "Conférence plénière",
+            role: "Université Paris Cité, France",
+            bio: [
+              "« Intelligence artificielle et recherche clinique en oncologie »",
+              "Horaire : 11h30 – 12h00",
+            ],
+          },
+        };
+
+        const bioOverlay = document.getElementById("bio-modal-overlay");
+        const bioModal = document.getElementById("bio-modal");
+        const bioClose = document.getElementById("bio-modal-close");
+        let bioLastFocus;
+
+        function openBio(key) {
+          const d = BIOS[key];
+          if (!d) return;
+          bioLastFocus = document.activeElement;
+          document.getElementById("bio-modal-initials").textContent =
+            d.initials;
+          document.getElementById("bio-modal-name").textContent = d.name;
+          document.getElementById("bio-modal-panel").textContent = d.panel;
+          document.getElementById("bio-modal-role").textContent = d.role;
+          document.getElementById("bio-modal-body").innerHTML = d.bio
+            .map((p) => "<p>" + p + "</p>")
+            .join("");
+          bioOverlay.classList.add("open");
+          document.body.style.overflow = "hidden";
+          bioClose.focus();
+        }
+
+        function closeBio() {
+          bioOverlay.classList.remove("open");
+          document.body.style.overflow = "";
+          if (bioLastFocus) bioLastFocus.focus();
+        }
+
+        document.querySelectorAll(".spk-bio-btn").forEach((btn) => {
+          btn.addEventListener("click", () => openBio(btn.dataset.spk));
+        });
+
+        bioClose.addEventListener("click", closeBio);
+        bioOverlay.addEventListener("click", (e) => {
+          if (e.target === bioOverlay) closeBio();
+        });
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && bioOverlay.classList.contains("open"))
+            closeBio();
+        });
+
+        bioModal.addEventListener("keydown", (e) => {
+          if (e.key !== "Tab") return;
+          const focusable = Array.from(
+            bioModal.querySelectorAll(
+              'button, a, input, [tabindex]:not([tabindex="-1"])',
+            ),
+          ).filter((el) => !el.disabled);
+          const first = focusable[0],
+            last = focusable[focusable.length - 1];
+          if (e.shiftKey && document.activeElement === first) {
+            e.preventDefault();
+            last.focus();
+          } else if (!e.shiftKey && document.activeElement === last) {
+            e.preventDefault();
+            first.focus();
+          }
+        });
+      })();
+    </script>
+
+    <script>
+      (function () {
+        // Ajoutez ici les enregistrements de la journée : { id: 'IDENTIFIANT_YOUTUBE', title: 'Titre de la session' }
+        const RECORDINGS = [];
+
+        let recIndex = 0;
+        if (!RECORDINGS.length) {
+          document
+            .getElementById("recordings")
+            .classList.add("recordings-empty");
+          return;
+        }
+        const recIframe = document.getElementById("rec-iframe");
+        const recCaption = document.getElementById("rec-caption");
+        const recDots = document.getElementById("rec-dots");
+
+        RECORDINGS.forEach((_, i) => {
+          const dot = document.createElement("button");
+          dot.className = "rec-dot" + (i === 0 ? " active" : "");
+          dot.addEventListener("click", () => showRecording(i));
+          recDots.appendChild(dot);
+        });
+
+        function showRecording(i) {
+          recIndex = (i + RECORDINGS.length) % RECORDINGS.length;
+          const video = RECORDINGS[recIndex];
+          recIframe.src = `https://www.youtube-nocookie.com/embed/${video.id}?rel=0`;
+          recCaption.textContent = video.title;
+          [...recDots.children].forEach((d, idx) =>
+            d.classList.toggle("active", idx === recIndex),
+          );
+        }
+
+        document
+          .getElementById("rec-prev")
+          .addEventListener("click", () => showRecording(recIndex - 1));
+        document
+          .getElementById("rec-next")
+          .addEventListener("click", () => showRecording(recIndex + 1));
+
+        showRecording(0);
+      })();
+    </script>
+  </body>
+</html>
