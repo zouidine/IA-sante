@@ -1842,6 +1842,34 @@ nav ul li a.nav-cta:hover {
 }
 
 /* ── VENUE ── */
+#venue {
+  padding-bottom: 14rem;
+}
+#venue::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: min(30vw, 500px);
+  background: url("imgs/rabat-skyline.png") center bottom / cover no-repeat;
+  -webkit-mask-image: linear-gradient(to top, #000 30%, transparent 100%);
+  mask-image: linear-gradient(to top, #000 30%, transparent 100%);
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+@media (max-width: 700px) {
+  #venue {
+    padding-bottom: 7rem;
+  }
+
+  #venue::after {
+    height: 80vw;
+    background-position: right bottom;
+    background-size: cover;
+  }
+}
 .venue-grid {
   display: grid;
   grid-template-columns: 1fr 1.1fr;
@@ -1994,34 +2022,6 @@ nav ul li a.nav-cta:hover {
 }
 
 /* ── CONTACT (dark, with the Rabat skyline of the brochure cover) ── */
-#contact {
-  padding-bottom: 14rem;
-}
-#contact::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: min(30vw, 500px);
-  background: url("imgs/rabat-skyline.png") center bottom / cover no-repeat;
-  -webkit-mask-image: linear-gradient(to top, #000 30%, transparent 100%);
-  mask-image: linear-gradient(to top, #000 30%, transparent 100%);
-  opacity: 0.9;
-  pointer-events: none;
-}
-
-@media (max-width: 700px) {
-  #contact {
-    padding-bottom: 7rem;
-  }
-
-  #contact::after {
-    height: 80vw;
-    background-position: right bottom;
-    background-size: cover;
-  }
-}
 
 .contact-inner {
   text-align: center;
